@@ -11,7 +11,7 @@ And the WRC package:
 
 `pip install wrc`
 
-# Commands to know
+# How to create the PR
 
 First, we need to download the repository to our computer:
 
